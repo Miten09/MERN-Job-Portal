@@ -1,0 +1,158 @@
+/* PAGE */
+.employer-page {
+    padding: 25px;
+    background: #f4f6fb;
+    min-height: 100vh;
+  }
+  
+  .employer-header h2 {
+    font-size: 26px;
+    margin-bottom: 4px;
+  }
+  
+  .employer-header p {
+    color: #6b7280;
+  }
+  
+  /* APPLICATIONS */
+  .applications-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 20px;
+  }
+  
+  .app-card {
+    background: white;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+  }
+  
+  .app-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .app-top h3 {
+    font-size: 18px;
+  }
+  
+  /* STATUS */
+  .status {
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    text-transform: capitalize;
+  }
+  
+  .status.applied {
+    background: #eef2ff;
+    color: #4338ca;
+  }
+  
+  .status.shortlisted {
+    background: #fff7ed;
+    color: #f59e0b;
+  }
+  
+  .status.rejected {
+    background: #fee2e2;
+    color: #dc2626;
+  }
+  
+  .status.selected {
+    background: #ecfdf5;
+    color: #059669;
+  }
+  
+  /* META */
+  .meta {
+    font-size: 14px;
+    color: #374151;
+    margin-top: 6px;
+  }
+  
+  /* ACTIONS */
+  .actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .btn.shortlist {
+    background: #f59e0b;
+    color: white;
+  }
+  
+  .btn.reject {
+    background: #ef4444;
+    color: white;
+  }
+  
+  .btn.select {
+    background: #10b981;
+    color: white;
+  }
+  
+  /* POST JOB */
+  .post-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .post-card {
+    width: 420px;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+  }
+  
+  .post-card h2 {
+    margin-bottom: 6px;
+  }
+  
+  .post-card p {
+    color: #6b7280;
+    margin-bottom: 20px;
+  }
+  
+  .post-card input,
+  .post-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+  }
+  
+  .post-card button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  
+  .post-card button:hover {
+    background: #1e40af;
+  }
+  
